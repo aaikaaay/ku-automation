@@ -6,7 +6,7 @@
   <!-- Main Pages -->
   <url>
     <loc>https://ai-automation-agency-gilt.vercel.app/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -70,12 +70,42 @@
   <!-- Blog -->
   <url>
     <loc>https://ai-automation-agency-gilt.vercel.app/blog.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <!-- Blog Posts -->
+  <url>
+    <loc>https://ai-automation-agency-gilt.vercel.app/blog-post.html?slug=a-proactive-guide-to-iso-42001-compliance-building-an-ai-management-system-in-engineering</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>KU Automation Blog</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-20</news:publication_date>
+      <news:title>A Proactive Guide to ISO 42001 Compliance: Building an AI Management System in Engineering</news:title>
+    </news:news>
+  </url>
+  
+  <url>
+    <loc>https://ai-automation-agency-gilt.vercel.app/blog-post.html?slug=digital-twin-predictive-maintenance-a-data-integration-playbook-for-engineering-operations</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>KU Automation Blog</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-06</news:publication_date>
+      <news:title>Digital Twin Predictive Maintenance: A Data Integration Playbook for Engineering Operations</news:title>
+    </news:news>
+  </url>
+  
   <url>
     <loc>https://ai-automation-agency-gilt.vercel.app/blog-post.html?slug=ai-for-legacy-datasheet-digitalization-bridging-analog-data-to-modern-digital-twins</loc>
     <lastmod>2026-11-04</lastmod>

@@ -1,6 +1,217 @@
 {
   "posts": [
     {
+      "slug": "a-proactive-guide-to-iso-42001-compliance-building-an-ai-management-system-in-engineering",
+      "title": "A Proactive Guide to ISO 42001 Compliance: Building an AI Management System in Engineering",
+      "excerpt": "Learn about a proactive guide to iso 42001 compliance: building an ai management system in engineering. Expert insights for engineering professionals.",
+      "date": "2026-11-20",
+      "modified": "2026-11-20",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/a-proactive-guide-to-iso-42001-compliance-building-an-ai-management-system-in-engineering.png",
+      "tags": [
+        "AI Governance",
+        "ISO 42001",
+        "AI Safety",
+        "Implementation",
+        "Engineering Management"
+      ],
+      "readTime": 13,
+      "wordCount": 2594,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "beyond-the-hype-building-a-practical-digital-twin-strategy-for-brownfield-assets",
+      "title": "Beyond the Hype: Building a Practical Digital Twin Strategy for Brownfield Assets",
+      "excerpt": "Learn about beyond the hype: building a practical digital twin strategy for brownfield assets. Expert insights for engineering professionals.",
+      "date": "2026-11-20",
+      "modified": "2026-11-20",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/beyond-the-hype-building-a-practical-digital-twin-strategy-for-brownfield-assets.png",
+      "tags": [
+        "Digital Twins",
+        "Implementation Strategy",
+        "Brownfield Assets",
+        "Predictive Maintenance",
+        "Engineering AI"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "ai-driven-change-order-reconciliation-ensuring-project-baseline-integrity-with-automated-comparisons",
+      "title": "AI-Driven Change Order Reconciliation: Ensuring Project Baseline Integrity with Automated Comparisons",
+      "excerpt": "Learn about ai-driven change order reconciliation: ensuring project baseline integrity with automated comparisons. Expert insights for engineering professionals.",
+      "date": "2026-11-18",
+      "modified": "2026-11-18",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/ai-driven-change-order-reconciliation-ensuring-project-baseline-integrity-with-automated-comparisons.png",
+      "tags": [
+        "Change Management",
+        "AI Automation",
+        "Engineering Workflows",
+        "Project Baselines",
+        "Data Reconciliation"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "ai-chatbots-for-engineering-project-status-updates-automating-reporting-and-stakeholder-communication",
+      "title": "AI Chatbots for Engineering Project Status Updates: Automating Reporting and Stakeholder Communication",
+      "excerpt": "Learn about ai chatbots for engineering project status updates: automating reporting and stakeholder communication. Expert insights for engineering professionals.",
+      "date": "2026-11-16",
+      "modified": "2026-11-16",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/ai-chatbots-for-engineering-project-status-updates-automating-reporting-and-stakeholder-communication.png",
+      "tags": [
+        "AI Chatbots",
+        "Project Management",
+        "Engineering Workflows",
+        "Automation",
+        "Stakeholder Communication",
+        "Reporting"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "continuous-ai-compliance-auditing-real-time-governance-for-engineering-systems",
+      "title": "Continuous AI Compliance Auditing: Real-Time Governance for Engineering Systems",
+      "excerpt": "Learn about continuous ai compliance auditing: real-time governance for engineering systems. Expert insights for engineering professionals.",
+      "date": "2026-11-13",
+      "modified": "2026-11-13",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/continuous-ai-compliance-auditing-real-time-governance-for-engineering-systems.png",
+      "tags": [
+        "AI Governance",
+        "Compliance",
+        "AI Safety",
+        "Auditing",
+        "Engineering Systems",
+        "Real-Time"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "ai-for-automated-pid-validation-ensuring-design-integrity-with-intelligent-checklists",
+      "title": "AI for Automated P&ID Validation: Ensuring Design Integrity with Intelligent Checklists",
+      "excerpt": "Learn about ai for automated p&id validation: ensuring design integrity with intelligent checklists. Expert insights for engineering professionals.",
+      "date": "2026-11-11",
+      "modified": "2026-11-11",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/ai-for-automated-pid-validation-ensuring-design-integrity-with-intelligent-checklists.png",
+      "tags": [
+        "P&ID Automation",
+        "Design Validation",
+        "AI Checklists",
+        "Engineering Workflows",
+        "Design Integrity"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "rag-for-engineering-design-reviews-accelerating-feedback-cycles-and-enhancing-compliance",
+      "title": "RAG for Engineering Design Reviews: Accelerating Feedback Cycles and Enhancing Compliance",
+      "excerpt": "Learn about rag for engineering design reviews: accelerating feedback cycles and enhancing compliance. Expert insights for engineering professionals.",
+      "date": "2026-11-09",
+      "modified": "2026-11-09",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/rag-for-engineering-design-reviews-accelerating-feedback-cycles-and-enhancing-compliance.png",
+      "tags": [
+        "RAG Systems",
+        "Engineering Design",
+        "Design Reviews",
+        "Compliance",
+        "Feedback Loops",
+        "AI Automation"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "digital-twin-predictive-maintenance-a-data-integration-playbook-for-engineering-operations",
+      "title": "Digital Twin Predictive Maintenance: A Data Integration Playbook for Engineering Operations",
+      "excerpt": "Learn about digital twin predictive maintenance: a data integration playbook for engineering operations. Expert insights for engineering professionals.",
+      "date": "2026-11-06",
+      "modified": "2026-11-06",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/digital-twin-predictive-maintenance-a-data-integration-playbook-for-engineering-operations.png",
+      "tags": [
+        "Digital Twins",
+        "Predictive Maintenance",
+        "Data Integration",
+        "Engineering Operations",
+        "Implementation Playbook"
+      ],
+      "readTime": 9,
+      "wordCount": 1883,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "ai-for-legacy-datasheet-digitalization-bridging-analog-data-to-modern-digital-twins",
       "title": "AI for Legacy Datasheet Digitalization: Bridging Analog Data to Modern Digital Twins",
       "excerpt": "Learn about ai for legacy datasheet digitalization: bridging analog data to modern digital twins. Expert insights for engineering professionals.",
@@ -375,7 +586,7 @@
       "modified": "2026-09-28",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-voice-agents.png",
+      "image": "/assets/blog/voice-agents-for-live-fmea-session-facilitation-automating-risk-analysis-workflows.png",
       "tags": [
         "Voice Agents",
         "FMEA",
@@ -401,7 +612,7 @@
       "modified": "2026-09-25",
       "published": true,
       "featured": false,
-      "image": "/blog/images/roi-calculation.png",
+      "image": "/assets/blog/predicting-your-ai-roi-a-4-quarter-financial-model-for-engineering-automation.png",
       "tags": [
         "ROI",
         "AI Implementation",
@@ -427,7 +638,7 @@
       "modified": "2026-09-23",
       "published": true,
       "featured": false,
-      "image": "/blog/images/pid-extraction.png",
+      "image": "/assets/blog/ai-powered-loop-diagrams-automating-instrumentation-and-control-system-extraction.png",
       "tags": [
         "Loop Diagrams",
         "Instrumentation Automation",
@@ -531,7 +742,7 @@
       "modified": "2026-09-14",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-voice-agents.png",
+      "image": "/assets/blog/voice-agents-for-vendor-rfi-clarification-calls-automating-procurement-conversations.png",
       "tags": [
         "Voice Agents",
         "RFI Automation",
@@ -583,7 +794,7 @@
       "modified": "2026-09-08",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-voice-agents.png",
+      "image": "/assets/blog/voice-agents-for-automated-pressure-relief-valve-study-walkthroughs.png",
       "tags": [
         "Voice Agents",
         "Process Safety",
@@ -844,7 +1055,7 @@
       "modified": "2026-08-16",
       "published": true,
       "featured": false,
-      "image": "/blog/images/2026-03-20-datasheet-ai-analysis.png",
+      "image": "/assets/blog/extracting-equipment-lists-from-issued-for-construction-datasheets-ai-powered-quantity-specification-reconciliation.png",
       "tags": [
         "Datasheet Automation",
         "Equipment Lists",
@@ -1270,7 +1481,7 @@
       "modified": "2026-07-08",
       "published": true,
       "featured": false,
-      "image": "/blog/images/pid-extraction.png",
+      "image": "/assets/blog/digitalizing-pid-validation-computer-vision-for-discrepancy-detection.png",
       "tags": [
         "P&ID Validation",
         "Computer Vision",
@@ -1350,7 +1561,7 @@
       "modified": "2026-06-29",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-voice-agents.png",
+      "image": "/assets/blog/voice-agents-for-streamlining-remote-site-inspections-in-epc-projects.png",
       "tags": [
         "Voice Agents",
         "EPC",
@@ -1537,7 +1748,7 @@
       "modified": "2026-06-17",
       "published": true,
       "featured": false,
-      "image": "/blog/images/process-safety-ai-reviewing-psv-sizing-blowdown-studies-and-hazop-reports-with-code-grade-rigour.jpg",
+      "image": "/assets/blog/process-safety-ai-reviewing-psv-sizing-blowdown-studies-and-hazop-reports-with-code-grade-rigour.png",
       "tags": [
         "Process Safety",
         "PSV Sizing",
@@ -1563,7 +1774,7 @@
       "modified": "2026-06-17",
       "published": true,
       "featured": false,
-      "image": "/blog/images/streamlining-engineering-change-orders-ai-powered-impact-analysis-and-workflow-automation.jpg",
+      "image": "/assets/blog/streamlining-engineering-change-orders-ai-powered-impact-analysis-and-workflow-automation.png",
       "tags": [
         "Change Order Management",
         "AI in Engineering",
@@ -1614,7 +1825,7 @@
       "modified": "2026-06-12",
       "published": true,
       "featured": false,
-      "image": "/blog/images/2026-03-28-digital-twins-predictive-maintenance.png",
+      "image": "/assets/blog/digital-twins-vibration-analytics-predictive-maintenance-for-rotating-equipment.png",
       "tags": [
         "Digital Twins",
         "Predictive Maintenance",
@@ -1692,7 +1903,7 @@
       "modified": "2026-06-05",
       "published": true,
       "featured": false,
-      "image": "/blog/images/scaling-ai-in-engineering-navigating-procurement-bottlenecks-from-pilot-to-production.jpg",
+      "image": "/assets/blog/scaling-ai-in-engineering-navigating-procurement-bottlenecks-from-pilot-to-production.png",
       "tags": [
         "AI Implementation",
         "Procurement",
@@ -1743,7 +1954,7 @@
       "modified": "2026-06-01",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-document-processing.png",
+      "image": "/assets/blog/ai-automation-in-engineering-real-world-document-processing-for-oil-gas-and-epc-projects.png",
       "tags": [
         "AI Automation",
         "Engineering",
@@ -1769,7 +1980,7 @@
       "modified": "2026-05-22",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-document-processing.png",
+      "image": "/assets/blog/ai-automation-in-engineering-real-world-document-processing-solutions-for-oil-gas-epc-projects.png",
       "tags": [
         "AI Automation",
         "Engineering",
@@ -1822,7 +2033,7 @@
       "modified": "2026-05-15",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-document-processing.png",
+      "image": "/assets/blog/ai-automation-in-engineering-transforming-document-processing-for-oil-gas-epc-projects.png",
       "tags": [
         "AI Automation",
         "Engineering",
@@ -1848,7 +2059,7 @@
       "modified": "2026-05-06",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-document-processing.png",
+      "image": "/assets/blog/ai-powered-document-processing-for-engineering-boost-efficiency-in-oil-gas-and-epc-projects.png",
       "tags": [
         "AI Automation",
         "Engineering",
@@ -1901,7 +2112,7 @@
       "modified": "2026-05-04",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-document-processing.png",
+      "image": "/assets/blog/ai-powered-document-automation-for-engineering-firms-real-world-use-cases-in-oil-gas-and-epc.png",
       "tags": [
         "AI",
         "Engineering",
@@ -1927,7 +2138,7 @@
       "modified": "2026-05-01",
       "published": true,
       "featured": false,
-      "image": "/blog/images/2026-05-01-ai-material-takeoff-mto.jpg",
+      "image": "/assets/blog/ai-material-takeoff-mto-automation.png",
       "tags": [
         "Material Take-Off",
         "MTO Automation",
@@ -1979,7 +2190,7 @@
       "modified": "2026-03-25",
       "published": true,
       "featured": false,
-      "image": "/blog/images/2026-03-25-vendor-document-control-ai.webp",
+      "image": "/assets/blog/stop-vendor-document-chaos-ai-powered-document-control-for-epc-projects.png",
       "tags": [
         "Document Control",
         "EPC",
@@ -2029,7 +2240,7 @@
       "modified": "2026-03-20",
       "published": true,
       "featured": false,
-      "image": "/blog/images/2026-03-20-datasheet-ai-analysis.png",
+      "image": "/assets/blog/from-manual-datasheet-reviews-to-ai-powered-analysis-a-step-by-step-implementation-guide.png",
       "tags": [
         "AI Automation",
         "Document Processing",
@@ -2105,7 +2316,7 @@
       "modified": "2026-03-10",
       "published": true,
       "featured": false,
-      "image": "/blog/images/agentic-ai-engineering.jpg",
+      "image": "/assets/blog/agentic-ai-for-engineering-autonomous-workflows-that-actually-work.png",
       "tags": [
         "Agentic AI",
         "Engineering",
@@ -2130,7 +2341,7 @@
       "modified": "2026-03-05",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-voice-agents.png",
+      "image": "/assets/blog/how-ai-voice-agents-are-revolutionizing-engineering-sales-calls.png",
       "tags": [
         "AI Voice Agents",
         "Sales Automation",
@@ -2155,7 +2366,7 @@
       "modified": "2026-03-03",
       "published": true,
       "featured": false,
-      "image": "/blog/images/pid-extraction.png",
+      "image": "/assets/blog/pid-diagram-ai-extraction.png",
       "tags": [
         "P&ID",
         "AI Automation",
@@ -2180,7 +2391,7 @@
       "modified": "2026-03-03",
       "published": true,
       "featured": false,
-      "image": "/blog/images/rfq-automation.png",
+      "image": "/assets/blog/reduce-rfq-response-time-ai.png",
       "tags": [
         "RFQ Automation",
         "AI Implementation",
@@ -2205,7 +2416,7 @@
       "modified": "2026-03-03",
       "published": true,
       "featured": false,
-      "image": "/blog/images/roi-calculation.png",
+      "image": "/assets/blog/roi-ai-automation-engineering.png",
       "tags": [
         "ROI",
         "AI Investment",
@@ -2230,7 +2441,7 @@
       "modified": "2026-03-03",
       "published": true,
       "featured": false,
-      "image": "/blog/images/ai-document-processing.png",
+      "image": "/assets/blog/ai-document-processing-engineering.png",
       "tags": [
         "Document Processing",
         "AI Automation",
@@ -2255,7 +2466,7 @@
       "modified": "2026-03-03",
       "published": true,
       "featured": false,
-      "image": "/blog/images/knowledge-base.png",
+      "image": "/assets/blog/engineering-knowledge-base-ai.png",
       "tags": [
         "Knowledge Management",
         "AI Implementation",
