@@ -1,6 +1,85 @@
 {
   "posts": [
     {
+      "slug": "vibration-analytics-for-bearing-fault-prediction-in-centrifugal-compressors-an-ai-powered-reliability-strategy",
+      "title": "Vibration Analytics for Bearing Fault Prediction in Centrifugal Compressors: An AI-Powered Reliability Strategy",
+      "excerpt": "Learn about vibration analytics for bearing fault prediction in centrifugal compressors: an ai-powered reliability strategy. Expert insights for engineering professionals.",
+      "date": "2026-11-27",
+      "modified": "2026-11-27",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/vibration-analytics-for-bearing-fault-prediction-in-centrifugal-compressors-an-ai-powered-reliability-strategy.png",
+      "tags": [
+        "Predictive Maintenance",
+        "Digital Twins",
+        "Bearing Analysis",
+        "Compressor Reliability",
+        "Vibration Monitoring",
+        "AI Engineering"
+      ],
+      "readTime": 9,
+      "wordCount": 1716,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "ai-powered-mto-reconciliation-validating-bill-of-materials-against-project-specifications",
+      "title": "AI-Powered MTO Reconciliation: Validating Bill of Materials Against Project Specifications",
+      "excerpt": "Learn about ai-powered mto reconciliation: validating bill of materials against project specifications. Expert insights for engineering professionals.",
+      "date": "2026-11-25",
+      "modified": "2026-11-25",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/ai-powered-mto-reconciliation-validating-bill-of-materials-against-project-specifications.png",
+      "tags": [
+        "MTO Automation",
+        "Bill of Materials",
+        "Design Validation",
+        "Project Specifications",
+        "AI in Engineering"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "agentic-ai-for-proactive-risk-identification-enhancing-safety-in-complex-engineering-projects",
+      "title": "Agentic AI for Proactive Risk Identification: Enhancing Safety in Complex Engineering Projects",
+      "excerpt": "Learn about agentic ai for proactive risk identification: enhancing safety in complex engineering projects. Expert insights for engineering professionals.",
+      "date": "2026-11-23",
+      "modified": "2026-11-23",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/agentic-ai-for-proactive-risk-identification-enhancing-safety-in-complex-engineering-projects.png",
+      "tags": [
+        "Agentic AI",
+        "Risk Management",
+        "Project Safety",
+        "Engineering Workflows",
+        "AI Automation"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "a-proactive-guide-to-iso-42001-compliance-building-an-ai-management-system-in-engineering",
       "title": "A Proactive Guide to ISO 42001 Compliance: Building an AI Management System in Engineering",
       "excerpt": "Learn about a proactive guide to iso 42001 compliance: building an ai management system in engineering. Expert insights for engineering professionals.",
