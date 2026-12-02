@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "automating-instrument-index-and-hook-up-drawing-cross-checking-in-epc-projects",
+      "title": "Automating Instrument Index and Hook-Up Drawing Cross-Checking in EPC Projects",
+      "excerpt": "Learn about automating instrument index and hook-up drawing cross-checking in epc projects. Expert insights for engineering professionals.",
+      "date": "2026-12-02",
+      "modified": "2026-12-02",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/automating-instrument-index-and-hook-up-drawing-cross-checking-in-epc-projects.png",
+      "tags": [
+        "Instrument Automation",
+        "Hook-Up Drawings",
+        "Index Reconciliation",
+        "Engineering Workflows",
+        "AI Validation"
+      ],
+      "readTime": 6,
+      "wordCount": 1162,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "vibration-analytics-for-bearing-fault-prediction-in-centrifugal-compressors-an-ai-powered-reliability-strategy",
       "title": "Vibration Analytics for Bearing Fault Prediction in Centrifugal Compressors: An AI-Powered Reliability Strategy",
       "excerpt": "Learn about vibration analytics for bearing fault prediction in centrifugal compressors: an ai-powered reliability strategy. Expert insights for engineering professionals.",
