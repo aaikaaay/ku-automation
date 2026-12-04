@@ -1,6 +1,58 @@
 {
   "posts": [
     {
+      "slug": "quantifying-operating-margin-expansion-through-predictive-maintenance-ai",
+      "title": "Quantifying Operating Margin Expansion Through Predictive Maintenance AI",
+      "excerpt": "Learn about quantifying operating margin expansion through predictive maintenance ai. Expert insights for engineering professionals.",
+      "date": "2026-12-04",
+      "modified": "2026-12-04",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/quantifying-operating-margin-expansion-through-predictive-maintenance-ai.png",
+      "tags": [
+        "Predictive Maintenance",
+        "ROI",
+        "Operating Margins",
+        "Reliability Engineering",
+        "AI Implementation"
+      ],
+      "readTime": 6,
+      "wordCount": 1243,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "iso-42001-readiness-checklist-for-critical-engineering-ai",
+      "title": "ISO 42001 Readiness Checklist for Critical Engineering AI",
+      "excerpt": "Learn about iso 42001 readiness checklist for critical engineering ai. Expert insights for engineering professionals.",
+      "date": "2026-12-04",
+      "modified": "2026-12-04",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/iso-42001-readiness-checklist-for-critical-engineering-ai.png",
+      "tags": [
+        "AI Governance",
+        "ISO 42001",
+        "AI Safety",
+        "Engineering Compliance",
+        "Risk Management"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "automating-instrument-index-and-hook-up-drawing-cross-checking-in-epc-projects",
       "title": "Automating Instrument Index and Hook-Up Drawing Cross-Checking in EPC Projects",
       "excerpt": "Learn about automating instrument index and hook-up drawing cross-checking in epc projects. Expert insights for engineering professionals.",
