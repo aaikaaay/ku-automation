@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "scaling-engineering-ai-beyond-the-pilot-phase-a-change-management-blueprint-for-plant-operations",
+      "title": "Scaling Engineering AI Beyond the Pilot Phase: A Change Management Blueprint for Plant Operations",
+      "excerpt": "Learn about scaling engineering ai beyond the pilot phase: a change management blueprint for plant operations. Expert insights for engineering professionals.",
+      "date": "2026-12-11",
+      "modified": "2026-12-11",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/scaling-engineering-ai-beyond-the-pilot-phase-a-change-management-blueprint-for-plant-operations.png",
+      "tags": [
+        "Change Management",
+        "AI Implementation",
+        "Plant Operations",
+        "Engineering Automation",
+        "Digital Transformation"
+      ],
+      "readTime": 7,
+      "wordCount": 1326,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "quantifying-operating-margin-expansion-through-predictive-maintenance-ai",
       "title": "Quantifying Operating Margin Expansion Through Predictive Maintenance AI",
       "excerpt": "Learn about quantifying operating margin expansion through predictive maintenance ai. Expert insights for engineering professionals.",
