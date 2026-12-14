@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "multi-agent-ai-workflows-for-automated-cause-and-effect-matrix-generation-in-safety-systems",
+      "title": "Multi-Agent AI Workflows for Automated Cause-and-Effect Matrix Generation in Safety Systems",
+      "excerpt": "Learn about multi-agent ai workflows for automated cause-and-effect matrix generation in safety systems. Expert insights for engineering professionals.",
+      "date": "2026-12-14",
+      "modified": "2026-12-14",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/multi-agent-ai-workflows-for-automated-cause-and-effect-matrix-generation-in-safety-systems.png",
+      "tags": [
+        "Multi-Agent Systems",
+        "Safety Systems",
+        "Cause and Effect Matrix",
+        "AI Workflows",
+        "Engineering Design"
+      ],
+      "readTime": 7,
+      "wordCount": 1360,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "scaling-engineering-ai-beyond-the-pilot-phase-a-change-management-blueprint-for-plant-operations",
       "title": "Scaling Engineering AI Beyond the Pilot Phase: A Change Management Blueprint for Plant Operations",
       "excerpt": "Learn about scaling engineering ai beyond the pilot phase: a change management blueprint for plant operations. Expert insights for engineering professionals.",
