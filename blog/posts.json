@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "automating-valve-datasheet-and-actuator-sizing-reconciliation-in-epc-procurement",
+      "title": "Automating Valve Datasheet and Actuator Sizing Reconciliation in EPC Procurement",
+      "excerpt": "Learn about automating valve datasheet and actuator sizing reconciliation in epc procurement. Expert insights for engineering professionals.",
+      "date": "2026-12-16",
+      "modified": "2026-12-16",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/automating-valve-datasheet-and-actuator-sizing-reconciliation-in-epc-procurement.png",
+      "tags": [
+        "Datasheet Automation",
+        "Actuator Sizing",
+        "Valve Procurement",
+        "AI in Engineering",
+        "Workflow Automation"
+      ],
+      "readTime": 6,
+      "wordCount": 1284,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "multi-agent-ai-workflows-for-automated-cause-and-effect-matrix-generation-in-safety-systems",
       "title": "Multi-Agent AI Workflows for Automated Cause-and-Effect Matrix Generation in Safety Systems",
       "excerpt": "Learn about multi-agent ai workflows for automated cause-and-effect matrix generation in safety systems. Expert insights for engineering professionals.",
