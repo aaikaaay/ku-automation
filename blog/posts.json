@@ -1,6 +1,58 @@
 {
   "posts": [
     {
+      "slug": "quantifying-engineering-change-impact-using-automated-ai-baselines",
+      "title": "Quantifying Engineering Change Impact Using Automated AI Baselines",
+      "excerpt": "Learn about quantifying engineering change impact using automated ai baselines. Expert insights for engineering professionals.",
+      "date": "2026-12-18",
+      "modified": "2026-12-18",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/quantifying-engineering-change-impact-using-automated-ai-baselines.png",
+      "tags": [
+        "Change Management",
+        "AI Automation",
+        "Project Baselines",
+        "Engineering Workflows",
+        "Data Reconciliation"
+      ],
+      "readTime": 6,
+      "wordCount": 1283,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
+      "slug": "iso-42001-compliance-roadmap-for-epc-design-automation",
+      "title": "ISO 42001 Compliance Roadmap for EPC Design Automation",
+      "excerpt": "Learn about iso 42001 compliance roadmap for epc design automation. Expert insights for engineering professionals.",
+      "date": "2026-12-18",
+      "modified": "2026-12-18",
+      "published": false,
+      "featured": false,
+      "image": "/assets/blog/iso-42001-compliance-roadmap-for-epc-design-automation.png",
+      "tags": [
+        "AI Governance",
+        "ISO 42001",
+        "Compliance",
+        "Engineering Design",
+        "Risk Management"
+      ],
+      "readTime": 5,
+      "wordCount": 0,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "automating-valve-datasheet-and-actuator-sizing-reconciliation-in-epc-procurement",
       "title": "Automating Valve Datasheet and Actuator Sizing Reconciliation in EPC Procurement",
       "excerpt": "Learn about automating valve datasheet and actuator sizing reconciliation in epc procurement. Expert insights for engineering professionals.",
