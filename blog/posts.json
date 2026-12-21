@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "agentic-ai-workflows-for-automated-piping-isometric-reconciliation",
+      "title": "Agentic AI Workflows for Automated Piping Isometric Reconciliation",
+      "excerpt": "Learn about agentic ai workflows for automated piping isometric reconciliation. Expert insights for engineering professionals.",
+      "date": "2026-12-21",
+      "modified": "2026-12-21",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/agentic-ai-workflows-for-automated-piping-isometric-reconciliation.png",
+      "tags": [
+        "Agentic AI",
+        "Piping Isometrics",
+        "Design Reconciliation",
+        "Engineering Workflows",
+        "AI Validation"
+      ],
+      "readTime": 6,
+      "wordCount": 1135,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "quantifying-engineering-change-impact-using-automated-ai-baselines",
       "title": "Quantifying Engineering Change Impact Using Automated AI Baselines",
       "excerpt": "Learn about quantifying engineering change impact using automated ai baselines. Expert insights for engineering professionals.",
