@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "automating-instrument-index-and-spi-tag-reconciliation-for-greenfield-epc",
+      "title": "Automating Instrument Index and SPI Tag Reconciliation for Greenfield EPC",
+      "excerpt": "Learn about automating instrument index and spi tag reconciliation for greenfield epc. Expert insights for engineering professionals.",
+      "date": "2026-12-23",
+      "modified": "2026-12-23",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/automating-instrument-index-and-spi-tag-reconciliation-for-greenfield-epc.png",
+      "tags": [
+        "Instrument Automation",
+        "SPI Data",
+        "Tag Reconciliation",
+        "Engineering Workflows",
+        "AI Validation"
+      ],
+      "readTime": 6,
+      "wordCount": 1224,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "agentic-ai-workflows-for-automated-piping-isometric-reconciliation",
       "title": "Agentic AI Workflows for Automated Piping Isometric Reconciliation",
       "excerpt": "Learn about agentic ai workflows for automated piping isometric reconciliation. Expert insights for engineering professionals.",
