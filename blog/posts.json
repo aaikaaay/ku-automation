@@ -1,6 +1,31 @@
 {
   "posts": [
     {
+      "slug": "iso-42001-compliance-audit-trail-for-critical-control-systems",
+      "title": "ISO 42001 Compliance Audit Trail for Critical Control Systems",
+      "excerpt": "Learn about iso 42001 compliance audit trail for critical control systems. Expert insights for engineering professionals.",
+      "date": "2026-12-25",
+      "modified": "2026-12-25",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/iso-42001-compliance-audit-trail-for-critical-control-systems.png",
+      "tags": [
+        "ISO 42001",
+        "AI Governance",
+        "Critical Systems",
+        "Compliance"
+      ],
+      "readTime": 6,
+      "wordCount": 1236,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "automating-instrument-index-and-spi-tag-reconciliation-for-greenfield-epc",
       "title": "Automating Instrument Index and SPI Tag Reconciliation for Greenfield EPC",
       "excerpt": "Learn about automating instrument index and spi tag reconciliation for greenfield epc. Expert insights for engineering professionals.",
