@@ -6,7 +6,7 @@
   <!-- Main Pages -->
   <url>
     <loc>https://ai-automation-agency-gilt.vercel.app/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -70,12 +70,27 @@
   <!-- Blog -->
   <url>
     <loc>https://ai-automation-agency-gilt.vercel.app/blog.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <!-- Blog Posts -->
+  <url>
+    <loc>https://ai-automation-agency-gilt.vercel.app/blog-post.html?slug=voice-agents-for-subsea-umbilical-rfi-resolution-calls</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>KU Automation Blog</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Voice Agents for Subsea Umbilical RFI Resolution Calls</news:title>
+    </news:news>
+  </url>
+  
   <url>
     <loc>https://ai-automation-agency-gilt.vercel.app/blog-post.html?slug=iso-42001-compliance-audit-trail-for-critical-control-systems</loc>
     <lastmod>2026-12-25</lastmod>

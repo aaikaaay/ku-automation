@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "voice-agents-for-subsea-umbilical-rfi-resolution-calls",
+      "title": "Voice Agents for Subsea Umbilical RFI Resolution Calls",
+      "excerpt": "Learn about voice agents for subsea umbilical rfi resolution calls. Expert insights for engineering professionals.",
+      "date": "2026-12-28",
+      "modified": "2026-12-28",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/voice-agents-for-subsea-umbilical-rfi-resolution-calls.png",
+      "tags": [
+        "Voice Agents",
+        "Subsea Engineering",
+        "RFI Resolution",
+        "Procurement",
+        "AI Automation"
+      ],
+      "readTime": 6,
+      "wordCount": 1126,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "iso-42001-compliance-audit-trail-for-critical-control-systems",
       "title": "ISO 42001 Compliance Audit Trail for Critical Control Systems",
       "excerpt": "Learn about iso 42001 compliance audit trail for critical control systems. Expert insights for engineering professionals.",
