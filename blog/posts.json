@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "automating-supplier-quotation-technical-compliance-evaluation-for-rotating-equipment",
+      "title": "Automating Supplier Quotation Technical Compliance Evaluation for Rotating Equipment",
+      "excerpt": "Learn about automating supplier quotation technical compliance evaluation for rotating equipment. Expert insights for engineering professionals.",
+      "date": "2026-12-30",
+      "modified": "2026-12-30",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/automating-supplier-quotation-technical-compliance-evaluation-for-rotating-equipment.png",
+      "tags": [
+        "RFQ Automation",
+        "Rotating Equipment",
+        "Procurement",
+        "AI in Engineering",
+        "Vendor Management"
+      ],
+      "readTime": 8,
+      "wordCount": 1589,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "voice-agents-for-subsea-umbilical-rfi-resolution-calls",
       "title": "Voice Agents for Subsea Umbilical RFI Resolution Calls",
       "excerpt": "Learn about voice agents for subsea umbilical rfi resolution calls. Expert insights for engineering professionals.",
