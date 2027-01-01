@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "slug": "iso-42001-clause-6-risk-assessment-matrix-for-brownfield-safety-instrumented-systems",
+      "title": "ISO 42001 Clause 6 Risk Assessment Matrix for Brownfield Safety Instrumented Systems",
+      "excerpt": "Learn about iso 42001 clause 6 risk assessment matrix for brownfield safety instrumented systems. Expert insights for engineering professionals.",
+      "date": "2027-01-01",
+      "modified": "2027-01-01",
+      "published": true,
+      "featured": false,
+      "image": "/assets/blog/iso-42001-clause-6-risk-assessment-matrix-for-brownfield-safety-instrumented-systems.png",
+      "tags": [
+        "ISO 42001",
+        "AI Governance",
+        "Safety Instrumented Systems",
+        "Risk Assessment",
+        "Brownfield Engineering"
+      ],
+      "readTime": 6,
+      "wordCount": 1139,
+      "author": {
+        "name": "Kingsley Uzowulu",
+        "title": "Founder & Lead Engineer, CEng MIMechE",
+        "avatar": "https://ai-automation-agency-gilt.vercel.app/assets/avatar-kingsley.png",
+        "bio": "Chartered Engineer with 21+ years of experience in oil & gas, EPC, and manufacturing. Passionate about applying AI to solve real engineering challenges.",
+        "linkedin": "https://linkedin.com/in/kingsleyuzowulu"
+      }
+    },
+    {
       "slug": "automating-supplier-quotation-technical-compliance-evaluation-for-rotating-equipment",
       "title": "Automating Supplier Quotation Technical Compliance Evaluation for Rotating Equipment",
       "excerpt": "Learn about automating supplier quotation technical compliance evaluation for rotating equipment. Expert insights for engineering professionals.",
